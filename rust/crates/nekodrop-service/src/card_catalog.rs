@@ -703,6 +703,17 @@ pub fn builtin_profiles() -> Vec<AdapterProfile> {
             INTEL_PROVIDERS,
             None,
         ),
+        // 8260 (experimental): same iwm path as the 8265, with 8000C firmware.
+        pcie(
+            "8086",
+            "24F3",
+            "Intel",
+            "Wireless-AC 8260 (8000, experimental)",
+            ChipKind::Iwm,
+            AdapterCapabilities::IWM_8265,
+            INTEL_PROVIDERS,
+            None,
+        ),
         // 8265 is 8000-family/API 36, not the 9000-family 9560/9260 profile.
         // The backend has a separate firmware and legacy RX path; keep it on-demand.
         pcie(

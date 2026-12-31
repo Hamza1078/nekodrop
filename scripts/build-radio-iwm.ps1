@@ -50,4 +50,5 @@ foreach ($file in $fwFiles) {
   Copy-Item -LiteralPath (Join-Path $fwSource $file) -Destination $fwDest -Force
 }
 Copy-Item -LiteralPath $fw8265 -Destination $fwDest -Force
+Copy-Item -LiteralPath (Join-Path $fwSource8265 'iwlwifi-8000C-36.ucode') -Destination $fwDest -Force
 Get-ChildItem $build -Filter *.exe | Select-Object Name, Length

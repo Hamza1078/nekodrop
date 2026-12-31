@@ -237,6 +237,13 @@ const IWL_9260_JF: FirmwareBlob = FirmwareBlob {
 };
 
 // ---- Intel 8000-series (Wireless-AC 8265, 8086:24FD) linux-firmware blob ----
+const IWL_8000C: FirmwareBlob = FirmwareBlob {
+    name: "iwlwifi-8000C-36.ucode",
+    sha256: "479931721F5E168D69D67C297C11738ACD75DA390ADB94F96030A1055F4CF57A",
+    origin: FirmwareOrigin::LinuxFirmware("intel/iwlwifi/iwlwifi-8000C-36.ucode"),
+};
+const INTEL_8260_SET: &[FirmwareBlob] = &[IWL_8000C];
+
 const IWL_8265: FirmwareBlob = FirmwareBlob {
     name: "iwlwifi-8265-36.ucode",
     sha256: "1336AFCD028ED094D1FE33893C84C273BB5711BE52970040344A75A12F276D56",
@@ -478,6 +485,7 @@ pub fn blobs_for_vid_pid(vid: &str, pid: &str) -> Option<&'static [FirmwareBlob]
         ("8086", "2526") => Some(INTEL_9260_SET),
         // Intel 8000-series PCIe card (Wireless-AC 8265, API 36)
         ("8086", "24FD") => Some(INTEL_8265_SET),
+        ("8086", "24F3") => Some(INTEL_8260_SET),
         // Realtek RTL8922AE / RTL8922AE-VS
         ("10EC", "8922" | "892B") => Some(RTW8922A_SET),
         // Realtek devourer-based PCIe & USB adapters (embedded firmware)

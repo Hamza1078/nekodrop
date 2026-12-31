@@ -14,6 +14,7 @@
     "passiveChannelFallback": true
   },
   "adapters": [
+    { "bus": "pcie", "vendorId": "8086", "deviceId": "24F3", "vendorName": "Intel", "familyName": "Wireless-AC 8260 (8000, experimental)", "vendorProviderPatterns": ["Intel", "Killer", "Rivet Networks"], "minBarBytes": "0x2000" },
     {
       "bus": "pcie",
       "vendorId": "8086",

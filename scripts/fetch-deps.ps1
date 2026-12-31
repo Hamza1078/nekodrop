@@ -71,6 +71,7 @@ function Get-IwmFirmware {
   Get-File "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/$lfw/LICENSES/LICENCE.iwlwifi_firmware" `
            (Join-Path $iwm8000Fw 'LICENCE.iwlwifi_firmware') `
            '16D5040C7CF851FC693B7542E20870935B99802533EA1BFD231C377A2305E5C5'
+  Get-File "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/$lfw/intel/iwlwifi/iwlwifi-8000C-36.ucode" (Join-Path $iwm8000Fw 'iwlwifi-8000C-36.ucode') '479931721F5E168D69D67C297C11738ACD75DA390ADB94F96030A1055F4CF57A'
   "linux-firmware (Intel 8265 / 8000-series API 36) @ $($lfw.Substring(0, 7))"
 }
 

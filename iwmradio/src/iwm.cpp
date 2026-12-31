@@ -2238,7 +2238,9 @@ bool IwmDevice::start(std::string &error) {
 
   /* Load the card's own firmware before the first register write. */
   const bool is_8265 = iwm_is_8265(_proxy.device());
-  const std::string &fw_path = is_8265 ? _opt.fw_path_8265
+  std::string fw_8000 = _opt.fw_path_8265;
+  if (_proxy.device() == 0x24F3) { const auto at = fw_8000.find("8265-36"); if (at != std::string::npos) fw_8000.replace(at, 7, "8000C-36"); }
+  const std::string fw_path = is_8265 ? fw_8000
                                        : (iwm_is_discrete(_proxy.device()) ? _opt.fw_path_9260 : _opt.fw_path);
   if (!iwm_load_firmware_file(fw_path, _fw, error)) {
     _proxy.close();
