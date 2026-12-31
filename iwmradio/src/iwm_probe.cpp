@@ -89,7 +89,7 @@ int main(int argc, char **argv) {
   mon_mac[0] = (mon_mac[0] | 0x02u) & ~0x01u;
 
   /* First verify live RX on Ch 6 (2.4 GHz, 20 MHz) for 3 seconds (guaranteed beacons!) */
-  if (!dev.start_monitor(6, 20, mon_mac)) {
+  if (!dev.start_monitor(channel, 20, mon_mac)) {
     log("FAILED in start_monitor(6, 20)");
     dev.stop();
     return 2;
