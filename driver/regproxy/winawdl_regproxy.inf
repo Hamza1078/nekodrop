@@ -56,6 +56,7 @@ HKR,,Icon,,"-5"
 %DeviceDesc% = RegProxy, PCI\VEN_8086&DEV_A370
 %DeviceDesc% = RegProxy, PCI\VEN_8086&DEV_2526
 %DeviceDesc% = RegProxy, PCI\VEN_8086&DEV_24FD
+%DeviceDesc% = RegProxy, PCI\VEN_8086&DEV_24F3
 %DeviceDescRtl% = RegProxy, PCI\VEN_10EC&DEV_C852
 %DeviceDescRtl8822% = RegProxy, PCI\VEN_10EC&DEV_C822
 %DeviceDescRtl8821% = RegProxy, PCI\VEN_10EC&DEV_C821
