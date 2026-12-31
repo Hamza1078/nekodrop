@@ -1219,6 +1219,7 @@ void IwmDevice::handle_rx_slot(unsigned slot, const RxFn *on_rx) {
 
     const size_t pay_len = iwm_rx_packet_payload_len(pkt);
     const uint8_t *pay = pkt->data;
+    static int diag_n = 0; if (_promisc && diag_n < 40) { diag_n++; _log("DIAG pkt code=" + std::to_string(code) + " len=" + std::to_string(pay_len)); }
 
     /* Command response? */
     if (!unsolicited && qid == _cmdqid) {
@@ -1560,6 +1561,7 @@ void IwmDevice::handle_rx_mpdu_legacy(const uint8_t *payload, size_t payload_len
     _last_rx_phy_valid = false;
     return;
   }
+  static int diag_m = 0; if (diag_m < 20) { diag_m++; _log("DIAG mpdu status=" + std::to_string(mpdu.status) + " len=" + std::to_string(mpdu.frame_len)); }
   if ((mpdu.status & (IWM_RX_MPDU_RES_STATUS_CRC_OK | IWM_RX_MPDU_RES_STATUS_OVERRUN_OK)) !=
       (IWM_RX_MPDU_RES_STATUS_CRC_OK | IWM_RX_MPDU_RES_STATUS_OVERRUN_OK)) {
     _last_rx_phy_valid = false;
