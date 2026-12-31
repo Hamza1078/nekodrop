@@ -2220,7 +2220,7 @@ bool IwmDevice::start(std::string &error) {
     std::string open_err;
     if (_proxy.open(open_err, kIntelVendor, kDev9560) ||
         _proxy.open(open_err, kIntelVendor, kDev9260) ||
-        _proxy.open(open_err, kIntelVendor, kDev8265)) {
+        _proxy.open(open_err, kIntelVendor, kDev8265) || _proxy.open(open_err, kIntelVendor, 0x24F3)) {
       _hw_rev_raw = rd(IWM_CSR_HW_REV);
       if (_hw_rev_raw != 0xFFFFFFFFu && _hw_rev_raw != 0u) {
         opened = true;

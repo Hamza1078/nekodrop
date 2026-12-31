@@ -169,7 +169,7 @@ constexpr uint32_t IWM_RFH_GEN_CFG_RB_CHUNK_SIZE_64    = 0x00000000u;
 constexpr uint32_t IWM_RFH_GEN_CFG_RB_CHUNK_SIZE_128   = 0x00000010u;
 
 /* 8265 and 9260 are discrete PCIe cards; 9560 is a CNVi radio. */
-constexpr bool iwm_is_8265(uint16_t pci_device) { return pci_device == 0x24FDu; }
+constexpr bool iwm_is_8265(uint16_t pci_device) { return pci_device == 0x24FDu || pci_device == 0x24F3u; }
 constexpr bool iwm_is_discrete(uint16_t pci_device) {
   return iwm_is_8265(pci_device) || pci_device == 0x2526u;
 }
