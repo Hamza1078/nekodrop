@@ -12,7 +12,7 @@ $DriverSettings = @{
   # The cards the Intel radios drive: Qu/QuZ CNVi, AX200,
   # AX210 family, the Bz AX203, experimental BE200/BE201, Ma AX211, and
   # experimental 8000-family AC 8265.
-  DeviceIds    = @('43F0', 'A0F0', '02F0', '06F0', '34F0', '3DF0', '4DF0', '2723', '2725', '272B', '7A70', '7AF0', '51F0', '51F1', '54F0', '7F70', '7740', 'A840', '7E40', 'A370', '2526', '24FD')
+  DeviceIds    = @('43F0', 'A0F0', '02F0', '06F0', '34F0', '3DF0', '4DF0', '2723', '2725', '272B', '7A70', '7AF0', '51F0', '51F1', '54F0', '7F70', '7740', 'A840', '7E40', 'A370', '2526', '24FD', '24F3')
   # Experimental Realtek PCIe card: RTL8821CE. The regproxy INF already binds the
   # generic PCI\VEN_10EC&DEV_C821 hardware ID, so take-card/give-card find it too.
   RtlDeviceIds = @('C821')
