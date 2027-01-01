@@ -197,7 +197,7 @@ public static class CardCatalog
         new AdapterProfile("8086", "2526", "Intel", "Wireless-AC 9260 (9000, experimental)", ChipKind.Iwm, Iwm9260Caps,
             ProxyInf, ProxyService, ProxyProvider, IntelProviders, Active: true),
         // Intel 8260 (8000 family, experimental): same path as the 8265, 8000C firmware.
-        new AdapterProfile("8086", "24F3", "Intel", "Wireless-AC 8260 (8000, experimental)", ChipKind.Iwm, Iwm8265Caps,
+        new AdapterProfile("8086", "24F3", "Intel", "Wireless-AC 8260 (8000, experimental)", ChipKind.Iwm, IwmCaps,
             ProxyInf, ProxyService, ProxyProvider, IntelProviders, Active: true),
         // Intel 8265 (8000 family): separate API 36 firmware and legacy RX path; on-demand only.
         new AdapterProfile("8086", "24FD", "Intel", "Wireless-AC 8265 (8000, experimental)", ChipKind.Iwm, Iwm8265Caps,

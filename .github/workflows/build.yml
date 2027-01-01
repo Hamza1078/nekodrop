@@ -7,7 +7,7 @@
 name: build
 on:
   push:
-    branches: [feat/rust-frontend-migration, feat/gpui-native, port-8260]
+    branches: [feat/rust-frontend-migration, feat/gpui-native, port-8260, concurrent-8260]
   workflow_dispatch:
   pull_request:
     paths:

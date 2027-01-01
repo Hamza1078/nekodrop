@@ -710,7 +710,7 @@ pub fn builtin_profiles() -> Vec<AdapterProfile> {
             "Intel",
             "Wireless-AC 8260 (8000, experimental)",
             ChipKind::Iwm,
-            AdapterCapabilities::IWM_8265,
+            AdapterCapabilities::IWM,
             INTEL_PROVIDERS,
             None,
         ),
